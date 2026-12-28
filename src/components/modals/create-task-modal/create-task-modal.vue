@@ -58,8 +58,7 @@ export default {
     },
     computed: {
         isFormValid() {
-          // return this.task.title.trim() !== '' && this.task.description.trim() !== '';
-          return true;
+          return this.task.title.trim() !== '' && this.task.description.trim() !== '';
         }
     },
     methods: {
